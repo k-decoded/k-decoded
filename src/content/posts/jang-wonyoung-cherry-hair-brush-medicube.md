@@ -25,6 +25,8 @@ vocab:
 
 <p class="not-prose -mt-4 mb-8 text-xs text-gray-400">Hero image: <a href="https://www.k-trendtimes.com/articles/medicube-forever-cherry-260604" target="_blank" rel="noopener noreferrer" class="underline hover:text-brand-600">K-Trend Times</a> — ©Medicube / APR.</p>
 
+<p class="not-prose mb-8 text-sm text-ink-400">This post contains an affiliate link. As an Amazon Associate I earn from qualifying purchases. See our <a href="/privacy#affiliate-links" class="underline">affiliate disclosure</a>.</p>
+
 If a translucent cherry-red brush with an oversized bow has been floating
 around your feed, it's not fan art — it's a real product, and it's
 reportedly sold through a 300-unit daily allocation at a Korean pop-up
@@ -111,6 +113,8 @@ reflect light more evenly, which reads as shinier. That's a real effect;
 it's just friction reduction, not a coating.
 
 ## Is it actually worth it?
+
+<p><a href="https://link.amazon/B06gL6Zrk" target="_blank" rel="sponsored nofollow noopener noreferrer" class="font-semibold text-brand-700 underline">Check the cherry hairbrush on Amazon (affiliate link)</a>. Confirm the product, seller and current price before ordering.</p>
 
 Here's the honest answer: as a hairbrush, it's a solid, fairly ordinary
 detangler — reviewers who've compared it side by side describe it as
